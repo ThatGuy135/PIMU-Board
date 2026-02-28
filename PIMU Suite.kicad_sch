@@ -924,6 +924,176 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MySymbols:FSV10150V (Schottky Diode)"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at -0.762 6.604 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Value" "FSV10150V (Schottky Diode)"
+				(at -8.128 4.318 0)
+				(effects
+					(font
+						(size 0.889 0.889)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "FES10D"
+				(at 19.05 -94.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/FSV10150V-D.PDF"
+				(at 19.05 -194.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Description" "Ultra-Low Forward Voltage Drop; RoHS Compliant; Green Molding Compound as per IEC61249 Standard; Very Low Profile: Typical Height of 1.1 mm; Lead Free in Compliance with EU RoHS 2011/65/EU Directive; Trench Schottky Technology; Low Thermal Resistance"
+				(at -0.254 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Height" "1.2"
+				(at 19.05 -394.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Part Number" "512-FSV10150V"
+				(at 19.05 -494.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FSV10150V?qs=8Nc07tNByyHDpnj9P4DlxQ%3D%3D"
+				(at 19.05 -594.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Name" "onsemi"
+				(at 19.05 -694.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer_Part_Number" "FSV10150V"
+				(at 19.05 -794.92 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+					(hide yes)
+				)
+			)
+			(symbol "FSV10150V (Schottky Diode)_1_1"
+				(rectangle
+					(start -3.81 2.54)
+					(end 3.81 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 1.27 180)
+					(length 2.54)
+					(name "A_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 -1.27 180)
+					(length 2.54)
+					(name "A_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "RSX:BMP280"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3590,6 +3760,12 @@
 		(uuid "d09be331-7660-4911-b18f-8c04a916a687")
 	)
 	(junction
+		(at 146.05 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "101f37f4-b0de-488c-af30-ae55dc6913ab")
+	)
+	(junction
 		(at 109.22 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3618,6 +3794,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7159b7c7-7070-4bce-b416-12117b32303c")
+	)
+	(junction
+		(at 115.57 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e0c344b-f48f-4c12-aa53-9ca0a3d67d4b")
 	)
 	(junction
 		(at 199.39 77.47)
@@ -3751,7 +3933,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 36.83) (xy 212.09 36.83)
+			(xy 220.98 36.83) (xy 212.09 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3861,6 +4043,26 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 21.59) (xy 146.05 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "642adeb7-4466-4bd9-ba8c-59564f77c5e5")
+	)
+	(wire
+		(pts
+			(xy 115.57 21.59) (xy 116.84 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66894f30-3add-4419-86eb-5a5e47ef7055")
+	)
+	(wire
+		(pts
 			(xy 172.72 92.71) (xy 180.34 92.71)
 		)
 		(stroke
@@ -3891,7 +4093,17 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 48.26) (xy 236.22 48.26)
+			(xy 49.53 24.13) (xy 49.53 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "701c8cb3-dd91-4697-a16b-add2d44b7587")
+	)
+	(wire
+		(pts
+			(xy 242.57 48.26) (xy 236.22 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3921,7 +4133,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 27.94) (xy 154.94 34.29)
+			(xy 86.36 24.13) (xy 86.36 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3931,7 +4143,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 39.37) (xy 212.09 39.37)
+			(xy 220.98 39.37) (xy 212.09 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3971,7 +4183,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 34.29) (xy 128.27 36.83)
+			(xy 59.69 30.48) (xy 59.69 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3991,23 +4203,13 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 34.29) (xy 128.27 34.29)
+			(xy 67.31 30.48) (xy 59.69 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9fec4e41-2024-4087-a2c5-3c1e40b2c45e")
-	)
-	(bus
-		(pts
-			(xy 43.18 78.74) (xy 52.07 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ffedc17-9b3d-4893-a5d7-426263da8e23")
 	)
 	(wire
 		(pts
@@ -4051,6 +4253,46 @@
 	)
 	(wire
 		(pts
+			(xy 115.57 19.05) (xy 115.57 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9701842-96ee-47e1-891b-851641f18ef5")
+	)
+	(wire
+		(pts
+			(xy 146.05 21.59) (xy 147.32 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae5c4391-356d-45a1-b749-5c745f02fd40")
+	)
+	(wire
+		(pts
+			(xy 30.48 30.48) (xy 22.86 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1a767c2-e08f-4d8e-b006-04e5f7bf71d6")
+	)
+	(wire
+		(pts
+			(xy 22.86 30.48) (xy 22.86 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3198d6c-999e-4902-a5d3-28ceb6f45117")
+	)
+	(wire
+		(pts
 			(xy 109.22 90.17) (xy 116.84 90.17)
 		)
 		(stroke
@@ -4091,6 +4333,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 78.74) (xy 52.07 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c71d4ec0-84e7-4188-9c61-75f1b6edc483")
+	)
+	(wire
+		(pts
 			(xy 43.18 86.36) (xy 52.07 86.36)
 		)
 		(stroke
@@ -4101,13 +4353,23 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 34.29) (xy 212.09 34.29)
+			(xy 220.98 34.29) (xy 212.09 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ccfc21be-ccdf-4bfe-ae1e-0214addc1a9f")
+	)
+	(wire
+		(pts
+			(xy 114.3 21.59) (xy 115.57 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce8f16e4-25f1-4efa-aca0-3952cf70780f")
 	)
 	(wire
 		(pts
@@ -4131,6 +4393,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 19.05) (xy 146.05 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e90f83db-76ec-4fe7-ac60-22f256edd760")
+	)
+	(wire
+		(pts
 			(xy 43.18 93.98) (xy 52.07 93.98)
 		)
 		(stroke
@@ -4141,7 +4413,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 34.29) (xy 154.94 34.29)
+			(xy 82.55 30.48) (xy 86.36 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4158,6 +4430,16 @@
 			(type default)
 		)
 		(uuid "f0f25c95-c788-49a9-9c9c-c5c53e39385c")
+	)
+	(wire
+		(pts
+			(xy 45.72 30.48) (xy 49.53 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f61de15d-b6e2-4cd3-9a2d-c92da01a3634")
 	)
 	(wire
 		(pts
@@ -4181,7 +4463,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 41.91) (xy 218.44 41.91)
+			(xy 212.09 41.91) (xy 220.98 41.91)
 		)
 		(stroke
 			(width 0)
@@ -4249,6 +4531,16 @@
 		)
 		(uuid "1944c458-636a-49b8-91bc-1a6e25eab3c3")
 	)
+	(label "SD_SCK"
+		(at 43.18 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a852ad4-7e90-412b-9179-0619e6384a3c")
+	)
 	(label "SD_MOSI"
 		(at 43.18 81.28 0)
 		(effects
@@ -4259,7 +4551,7 @@
 		)
 		(uuid "20fbb516-50d7-49e1-a902-a91c49550a4a")
 	)
-	(label "UART_TO_TEENSY"
+	(label "RX"
 		(at 99.06 80.01 180)
 		(effects
 			(font
@@ -4268,6 +4560,16 @@
 			(justify right bottom)
 		)
 		(uuid "27dbdd39-0696-42d4-bbb8-3ca0963baf49")
+	)
+	(label "5V IN"
+		(at 220.98 36.83 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2bf39781-ae36-419c-bf11-3531f15809a0")
 	)
 	(label "SDA_LINE"
 		(at 185.42 80.01 0)
@@ -4299,13 +4601,13 @@
 		)
 		(uuid "60c044b8-bf98-4870-9be7-1e2125cf2fc2")
 	)
-	(label "UART_FROM_TEENSY"
-		(at 242.57 53.34 0)
+	(label "TX"
+		(at 242.57 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "7ca95677-87e2-4d86-af7b-21d6ad9ece21")
 	)
@@ -4329,27 +4631,27 @@
 		)
 		(uuid "7f7ecfc9-a114-485e-b3c9-f918980a32ef")
 	)
-	(label "UART_TO_TEENSY"
-		(at 242.57 50.8 0)
+	(label "RX"
+		(at 242.57 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "7f818df1-a793-4edf-9da8-fac536cf2546")
 	)
 	(label "TE"
-		(at 218.44 41.91 0)
+		(at 220.98 41.91 180)
 		(effects
 			(font
 				(size 1.143 1.143)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "83c9c1c3-0e4e-48f2-a754-2579ee65ad69")
 	)
-	(label "UART_FROM_TEENSY"
+	(label "TX"
 		(at 99.06 82.55 180)
 		(effects
 			(font
@@ -4359,15 +4661,35 @@
 		)
 		(uuid "891b5cca-8811-4c66-a5f0-534e12cdd4a7")
 	)
-	(label "SD_SCK"
-		(at 43.18 78.74 0)
+	(label "5V IN"
+		(at 146.05 19.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "c88c32a1-0cfc-4c90-8876-a4a2d61fef58")
+		(uuid "91581b87-0bc5-4f45-9899-87e3f27974ef")
+	)
+	(label "3.3V IN"
+		(at 115.57 19.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "93cb2576-62ce-4187-aa30-64914d4b777e")
+	)
+	(label "3.3V IN"
+		(at 220.98 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9ddf75ef-31b2-47a9-a4b4-3e961d4f701e")
 	)
 	(label "SCL_LINE"
 		(at 185.42 77.47 0)
@@ -4724,7 +5046,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 147.32 34.29 90)
+		(at 78.74 30.48 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4733,7 +5055,7 @@
 		(fields_autoplaced yes)
 		(uuid "182a8520-8c8c-4d67-adc7-552cb8b872f3")
 		(property "Reference" "R1"
-			(at 147.32 27.94 90)
+			(at 78.74 24.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4741,7 +5063,7 @@
 			)
 		)
 		(property "Value" "~65Ω"
-			(at 147.32 30.48 90)
+			(at 78.74 26.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4749,7 +5071,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 147.574 33.274 90)
+			(at 78.994 29.464 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4758,7 +5080,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 147.32 34.29 0)
+			(at 78.74 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4767,7 +5089,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 147.32 34.29 0)
+			(at 78.74 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4883,7 +5205,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RSX:IMU"
+		(property "Footprint" "myfootprints:IMU_RSX"
 			(at 231.14 76.2 0)
 			(effects
 				(font
@@ -4981,7 +5303,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_VH_B4P-VH-B_1x04_P3.96mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_VH_B4PS-VH_1x04_P3.96mm_Horizontal"
 			(at 207.01 36.83 0)
 			(effects
 				(font
@@ -5136,6 +5458,149 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 22.86 33.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "37cfe031-6d73-444d-8c8f-6cb876890463")
+		(property "Reference" "#PWR018"
+			(at 22.86 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 22.86 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 22.86 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 22.86 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 22.86 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c6f24917-c7a1-47eb-bc83-cccb9f5e80d7")
+		)
+		(instances
+			(project "PIMU Suite"
+				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 34.29 30.48 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39c37be9-20c1-4124-8873-d2f7c0f89400")
+		(property "Reference" "D2"
+			(at 32.7025 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R_LED"
+			(at 32.7025 26.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+			(at 34.29 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 34.29 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "PWR"
+			(at 34.29 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 34.29 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9ba84555-aec2-45de-8964-d0ae44cb38b1")
+		)
+		(pin "2"
+			(uuid "32272d81-5873-48a6-b14d-0b98e0d085af")
+		)
+		(instances
+			(project "PIMU Suite"
+				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 219.71 97.79 0)
 		(unit 1)
@@ -5269,6 +5734,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 41.91 30.48 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3e10ce3d-1758-4e5c-bd6e-2c7ccd498c2f")
+		(property "Reference" "R2"
+			(at 41.91 24.13 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~150Ω"
+			(at 41.91 26.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 42.164 29.464 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 41.91 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 41.91 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e2476b70-826c-49c8-b2a5-ce16d1668360")
+		)
+		(pin "2"
+			(uuid "4dc0b238-4e9a-4b32-a33d-bc1b67e05331")
+		)
+		(instances
+			(project "PIMU Suite"
+				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "teensy:Teensy4.1")
 		(at 144.78 114.3 0)
 		(unit 1)
@@ -5294,7 +5827,7 @@
 				)
 			)
 		)
-		(property "Footprint" "teensy.pretty-master:Teensy41"
+		(property "Footprint" "Teensy 4.1:Teensy41"
 			(at 134.62 104.14 0)
 			(effects
 				(font
@@ -5599,7 +6132,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 214.63 34.29 90)
+		(at 220.98 34.29 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5607,7 +6140,7 @@
 		(dnp no)
 		(uuid "5b81a7fc-c7e1-409f-a9ce-193afc2976c4")
 		(property "Reference" "#PWR06"
-			(at 220.98 34.29 0)
+			(at 227.33 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5616,7 +6149,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 220.726 34.29 90)
+			(at 227.076 34.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5624,7 +6157,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 34.29 0)
+			(at 220.98 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5633,7 +6166,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 34.29 0)
+			(at 220.98 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5642,7 +6175,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 214.63 34.29 0)
+			(at 220.98 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5724,73 +6257,6 @@
 			(project ""
 				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
 					(reference "TP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 214.63 39.37 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6595b293-c7b5-46b6-89b2-fb4aecb7bec9")
-		(property "Reference" "#PWR011"
-			(at 210.82 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 218.44 39.3701 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 214.63 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5c3a8d74-a14d-4509-8347-a058a19f2354")
-		)
-		(instances
-			(project "PIMU Suite"
-				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
-					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -5996,6 +6462,131 @@
 		)
 	)
 	(symbol
+		(lib_id "MySymbols:FSV10150V (Schottky Diode)")
+		(at 146.05 27.94 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7769da8f-ae35-465f-b040-c458cba8bcc0")
+		(property "Reference" "D4"
+			(at 149.86 26.6699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "FSV10150V (Schottky Diode)"
+			(at 149.86 29.21 90)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "FES10D"
+			(at 240.97 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/FSV10150V-D.PDF"
+			(at 340.97 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Ultra-Low Forward Voltage Drop; RoHS Compliant; Green Molding Compound as per IEC61249 Standard; Very Low Profile: Typical Height of 1.1 mm; Lead Free in Compliance with EU RoHS 2011/65/EU Directive; Trench Schottky Technology; Low Thermal Resistance"
+			(at 153.67 28.194 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.2"
+			(at 540.97 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "512-FSV10150V"
+			(at 640.97 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FSV10150V?qs=8Nc07tNByyHDpnj9P4DlxQ%3D%3D"
+			(at 740.97 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "onsemi"
+			(at 840.97 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "FSV10150V"
+			(at 940.97 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5894fa0f-883c-45cf-9ac1-b3b4c95a0c6f")
+		)
+		(pin "2"
+			(uuid "307f262f-eb03-450a-b4f6-160fe4107ac9")
+		)
+		(pin "3"
+			(uuid "8bace37a-6507-48ac-9b97-b4f912eeb261")
+		)
+		(instances
+			(project "PIMU Suite"
+				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 231.14 50.8 0)
 		(unit 1)
@@ -6067,8 +6658,74 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 115.57 34.29 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87979c43-4b2a-4274-94f0-5a8cb0461ef3")
+		(property "Reference" "#PWR020"
+			(at 115.57 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 115.57 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 115.57 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 115.57 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 115.57 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cd8c99ab-74e1-4dd0-aeef-c990c5c9be9c")
+		)
+		(instances
+			(project "PIMU Suite"
+				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
-		(at 139.7 34.29 0)
+		(at 71.12 30.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6077,15 +6734,15 @@
 		(fields_autoplaced yes)
 		(uuid "8cbfb0c3-642e-4319-a4b0-a25d8dc53edd")
 		(property "Reference" "D1"
-			(at 138.1125 27.94 0)
+			(at 69.5325 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 138.1125 30.48 0)
+		(property "Value" "R_LED"
+			(at 69.5325 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6093,7 +6750,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 139.7 34.29 0)
+			(at 71.12 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6102,7 +6759,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 139.7 34.29 0)
+			(at 71.12 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6111,7 +6768,7 @@
 			)
 		)
 		(property "Description" "PWR"
-			(at 139.7 34.29 0)
+			(at 71.12 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6120,7 +6777,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 139.7 34.29 0)
+			(at 71.12 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6138,6 +6795,72 @@
 			(project ""
 				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 49.53 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91d79fd6-5a50-4f6d-ad9c-ec4516acd757")
+		(property "Reference" "#PWR019"
+			(at 49.53 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 49.53 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 49.53 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 49.53 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "07e0141e-aeec-45eb-b7d1-2366ce6b3f1b")
+		)
+		(instances
+			(project "PIMU Suite"
+				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -6276,7 +6999,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 154.94 27.94 0)
+		(at 86.36 24.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6285,7 +7008,7 @@
 		(fields_autoplaced yes)
 		(uuid "a2dca105-2803-4ba9-97a1-9770543de0ba")
 		(property "Reference" "#PWR013"
-			(at 154.94 31.75 0)
+			(at 86.36 27.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6294,7 +7017,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 154.94 22.86 0)
+			(at 86.36 19.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6302,7 +7025,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 27.94 0)
+			(at 86.36 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6311,7 +7034,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 27.94 0)
+			(at 86.36 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6320,7 +7043,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 154.94 27.94 0)
+			(at 86.36 24.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6366,7 +7089,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RSX:MODULE_MICROSD_SPI_OR_SDIO_CARD"
+		(property "Footprint" "myfootprints:MODULE_MICROSD_SPI_OR_SDIO_CARD"
 			(at 67.31 83.82 0)
 			(effects
 				(font
@@ -6541,6 +7264,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 146.05 34.29 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "adafc6e7-214c-4599-9082-b4cd77ae3949")
+		(property "Reference" "#PWR021"
+			(at 146.05 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 146.05 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 146.05 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "22b8414a-59bd-4f0c-9e8f-7a67d0efb145")
+		)
+		(instances
+			(project "PIMU Suite"
+				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 82.55 57.15 0)
 		(unit 1)
@@ -6608,7 +7397,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 238.76 48.26 90)
+		(at 242.57 48.26 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6616,7 +7405,7 @@
 		(dnp no)
 		(uuid "bffead8e-7936-4de4-be78-effe7741c44d")
 		(property "Reference" "#PWR017"
-			(at 245.11 48.26 0)
+			(at 248.92 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6625,7 +7414,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 244.094 47.244 90)
+			(at 247.904 47.244 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6633,7 +7422,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 48.26 0)
+			(at 242.57 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6642,7 +7431,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 48.26 0)
+			(at 242.57 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6651,7 +7440,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 238.76 48.26 0)
+			(at 242.57 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6666,6 +7455,131 @@
 			(project "PIMU Suite"
 				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MySymbols:FSV10150V (Schottky Diode)")
+		(at 115.57 27.94 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cd737776-b330-4dcb-805a-69fb39ed2579")
+		(property "Reference" "D3"
+			(at 119.38 26.6699 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "FSV10150V (Schottky Diode)"
+			(at 119.38 29.21 90)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "FES10D"
+			(at 210.49 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/FSV10150V-D.PDF"
+			(at 310.49 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Description" "Ultra-Low Forward Voltage Drop; RoHS Compliant; Green Molding Compound as per IEC61249 Standard; Very Low Profile: Typical Height of 1.1 mm; Lead Free in Compliance with EU RoHS 2011/65/EU Directive; Trench Schottky Technology; Low Thermal Resistance"
+			(at 123.19 28.194 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Height" "1.2"
+			(at 510.49 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Part Number" "512-FSV10150V"
+			(at 610.49 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FSV10150V?qs=8Nc07tNByyHDpnj9P4DlxQ%3D%3D"
+			(at 710.49 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Name" "onsemi"
+			(at 810.49 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "FSV10150V"
+			(at 910.49 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "506a2977-5cac-47a8-8a0c-d3b14c2ef82d")
+		)
+		(pin "2"
+			(uuid "982b1e73-5d11-402c-959f-889967e19c78")
+		)
+		(pin "3"
+			(uuid "abb4f335-2a13-4eba-b7d2-0a582374a9f7")
+		)
+		(instances
+			(project ""
+				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -6831,7 +7745,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RSX:BMP280"
+		(property "Footprint" "myfootprints:BMP280"
 			(at 232.41 102.87 0)
 			(effects
 				(font
@@ -6955,73 +7869,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 214.63 36.83 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f6f3ca1a-8e59-4ed3-ad68-16b161795452")
-		(property "Reference" "#PWR012"
-			(at 210.82 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V"
-			(at 218.44 36.8301 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 214.63 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "183d7b8d-6510-4e01-af05-1b31f7d5a738")
-		)
-		(instances
-			(project "PIMU Suite"
-				(path "/f92a9e59-93af-435a-9a9e-44bda57be41a"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 240.03 20.32 180)
 		(unit 1)
@@ -7089,7 +7936,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 128.27 36.83 0)
+		(at 59.69 33.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7098,7 +7945,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd7f8b85-58fc-4a75-89de-a91f6e669efa")
 		(property "Reference" "#PWR05"
-			(at 128.27 43.18 0)
+			(at 59.69 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7107,7 +7954,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 128.27 41.91 0)
+			(at 59.69 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7115,7 +7962,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 36.83 0)
+			(at 59.69 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7124,7 +7971,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 36.83 0)
+			(at 59.69 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7133,7 +7980,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 128.27 36.83 0)
+			(at 59.69 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)

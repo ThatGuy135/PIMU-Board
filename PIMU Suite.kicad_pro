@@ -192,7 +192,8 @@
         0.15,
         0.2,
         0.4,
-        0.6
+        0.6,
+        0.8
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -516,7 +517,7 @@
       "plot": "Gerber/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "PIMU Suite.step",
+      "step": "../../../../3D Models/Assembled Boards/PIMU Suite/PIMU Suite V2.1.step",
       "svg": "",
       "vrml": ""
     },
